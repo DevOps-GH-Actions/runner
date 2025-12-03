@@ -18,7 +18,6 @@ resource "aws_instance" "runner" {
     )
 } 
 
-
 resource "aws_security_group" "main" {
     name = "${var.project}-${var.environment}-runner"
     description = "Created for Runner node"
